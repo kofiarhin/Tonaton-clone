@@ -181,61 +181,61 @@ span {
 
 .one {
     padding: 65px;
-    background-image: url(../images/apt1.jpg);
+    background-image: url(/images/apt1.jpg);
     background-size: cover;
 }
 
 .two {
     padding: 65px;
-    background-image: url(../images/apt2.jpeg);
+    background-image: url(/images/apt2.jpeg);
     background-size: cover;
 }
 
 .three {
     padding: 65px;
-    background-image: url(../images/apt3.jpeg);
+    background-image: url(/images/apt3.jpeg);
     background-size: cover;
 }
 
 .four {
     padding: 65px;
-    background-image: url(../images/apt4.jpeg);
+    background-image: url(/images/apt4.jpeg);
     background-size: cover;
 }
 
 .five {
     padding: 65px;
-    background-image: url(../images/apt5.jpeg);
+    background-image: url(/images/apt5.jpeg);
     background-size: cover;
 }
 
 .six {
     padding: 65px;
-    background-image: url(../images/apt6.jpeg);
+    background-image: url(/images/apt6.jpeg);
     background-size: cover;
 }
 
 .seven {
     padding: 65px;
-    background-image: url(../images/land1.jpeg);
+    background-image: url(/images/land1.jpeg);
     background-size: cover;
 }
 
 .eight {
     padding: 65px;
-    background-image: url(../images/land2.jpeg);
+    background-image: url(/images/land2.jpeg);
     background-size: cover;
 }
 
 .nine {
     padding: 65px;
-    background-image: url(../images/shop1.jpeg);
+    background-image: url(/images/shop1.jpeg);
     background-size: cover;
 }
 
 .ten {
     padding: 65px;
-    background-image: url(../images/shop2.jpeg);
+    background-image: url(/images/shop2.jpeg);
     background-size: cover;
 }
 
